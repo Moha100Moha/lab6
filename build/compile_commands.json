@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab6/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\lab6.dir\\main.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab6\\main.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab6/main.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab6/build/CMakeFiles/lab6.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab6/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\lab6.dir\\matrix.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab6\\matrix.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab6/matrix.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab6/build/CMakeFiles/lab6.dir/matrix.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/lab6/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\lab6.dir\\square_matrix.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\lab6\\square_matrix.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/lab6/square_matrix.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/lab6/build/CMakeFiles/lab6.dir/square_matrix.cpp.obj"
+}
+]
